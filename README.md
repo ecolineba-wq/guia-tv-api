@@ -1,0 +1,2 @@
+# API EPG
+Sube todos los archivos, incluida la carpeta oculta .github, a un repositorio público. Settings > Pages > Source: GitHub Actions. Actions > Actualizar programación > Run workflow. La URL publicada contiene index.json y archivos YYYY-MM-DD.json. Si fallan todas las fuentes, no se despliega y se conserva la publicación anterior. Los horarios de cron pueden retrasarse. Comprueba los permisos de redistribución de cada fuente antes de publicar; elimina las fuentes no autorizadas de update.py. No se garantiza cobertura semanal.
